@@ -2,7 +2,7 @@
   <img src="assets/lumen.svg" width="96" height="96" alt="Lumen Browser">
   <h1>L U M E N</h1>
   <p><strong>Быстро. Тихо. Без рекламы.</strong></p>
-  <p>Современный браузер на Rust со встроенным VPN, блокировкой рекламы и гибкой персонализацией.</p>
+  <p>Современный браузер на Rust блокировкой рекламы и гибкой персонализацией.</p>
   <p>
     <a href="https://github.com/L4NOTTE/LUMEN-IS-Web-browser/releases/latest"><img src="https://img.shields.io/github/v/release/L4NOTTE/LUMEN-IS-Web-browser?style=for-the-badge&amp;color=e76aa8&amp;label=Release" alt="Последний релиз"></a>
     <img src="https://img.shields.io/badge/Rust-native-24262c?style=for-the-badge&amp;logo=rust" alt="Rust">
@@ -21,7 +21,7 @@
 
 ## О проекте
 
-**Lumen Browser** — браузер для повседневной работы, созданный с акцентом на удобство, лаконичный интерфейс и управляемое потребление ресурсов. В одном приложении объединены привычная навигация, персонализация, блокировка рекламы, инструменты разработчика и встроенный VPN.
+**Lumen Browser** — браузер для повседневной работы, созданный с акцентом на удобство, лаконичный интерфейс и управляемое потребление ресурсов. В одном приложении объединены привычная навигация, персонализация, блокировка рекламы, инструменты разработчика.
 
 Основная логика написана на **Rust**, а пользовательский интерфейс — на HTML, CSS и JavaScript. Для отображения веб-страниц Windows использует Microsoft Edge WebView2 на базе Chromium, а Linux — WebKitGTK.
 
