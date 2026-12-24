@@ -10,6 +10,7 @@
     <img src="https://img.shields.io/badge/Linux-Preview-24262c?style=for-the-badge&amp;logo=linux" alt="Linux Preview">
   </p>
   <p>
+    <a href="https://l4notte.github.io/Lumen/index.html"><strong>Официальный сайт</strong></a> ·
     <a href="https://github.com/L4NOTTE/LUMEN-IS-Web-browser/releases/latest"><strong>Скачать Lumen</strong></a> ·
     <a href="#возможности">Возможности</a> ·
     <a href="https://github.com/L4NOTTE/LUMEN-IS-Web-browser/issues">Обратная связь</a>
