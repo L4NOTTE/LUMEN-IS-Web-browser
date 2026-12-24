@@ -2,7 +2,7 @@
   <img src="assets/lumen.svg" width="96" height="96" alt="Lumen Browser">
   <h1>L U M E N</h1>
   <p><strong>Быстро. Тихо. Без рекламы.</strong></p>
-  <p>Современный браузер на Rust блокировкой рекламы и гибкой персонализацией.</p>
+  <p>Современный браузер на Rust с блокировкой рекламы и гибкой персонализацией.</p>
   <p>
     <a href="https://github.com/L4NOTTE/LUMEN-IS-Web-browser/releases/latest"><img src="https://img.shields.io/github/v/release/L4NOTTE/LUMEN-IS-Web-browser?style=for-the-badge&amp;color=e76aa8&amp;label=Release" alt="Последний релиз"></a>
     <img src="https://img.shields.io/badge/Rust-native-24262c?style=for-the-badge&amp;logo=rust" alt="Rust">
@@ -47,16 +47,17 @@ Lumen — самостоятельное приложение со своим и
 
 ## Скачать Lumen
 
-**Актуальный релиз: 0.6.0 · 6 декабря 2026 года.**
+**Windows x64: версия 0.6.5**. Комплект подготовлен локально; файлы появятся на странице выпусков после публикации.
 
-| Платформа | Сборка | Скачать |
+| Платформа | Сборка | Файл |
 | :--- | :--- | :--- |
-| Windows x64 | Установщик | [LumenSetup.exe](https://github.com/L4NOTTE/LUMEN-IS-Web-browser/releases/download/v0.6.0/LumenSetup.exe) |
-| Windows x64 | Portable | [Portable.x64.zip](https://github.com/L4NOTTE/LUMEN-IS-Web-browser/releases/download/v0.6.0/Portable.x64.zip) |
-| Ubuntu x64 · Preview | DEB | [lumen_0.6.0_amd64.deb](https://github.com/L4NOTTE/LUMEN-IS-Web-browser/releases/download/v0.6.0/lumen_0.6.0_amd64.deb) |
-| Linux x86_64 · Preview | TAR.GZ | [lumen-0.6.0-linux-x86_64.tar.gz](https://github.com/L4NOTTE/LUMEN-IS-Web-browser/releases/download/v0.6.0/lumen-0.6.0-linux-x86_64.tar.gz) |
+| Windows x64 | Установщик EXE | `LumenSetup.exe` |
+| Windows x64 | Установщик MSI | `Lumen-x64.msi` |
+| Windows x64 | Portable | `Lumen-0.6.5-portable-x64.zip` |
+| Ubuntu x64 · Preview 0.6.0 | DEB | `lumen_0.6.0_amd64.deb` |
+| Linux x86_64 · Preview 0.6.0 | TAR.GZ | `lumen-0.6.0-linux-x86_64.tar.gz` |
 
-[Последний релиз](https://github.com/L4NOTTE/LUMEN-IS-Web-browser/releases/latest) · [Все версии](https://github.com/L4NOTTE/LUMEN-IS-Web-browser/releases) · [Контрольные суммы SHA-256](https://github.com/L4NOTTE/LUMEN-IS-Web-browser/releases/download/v0.6.0/SHA256SUMS.txt)
+Linux не пересобирался для 0.6.5. [Последний опубликованный релиз](https://github.com/L4NOTTE/LUMEN-IS-Web-browser/releases/latest) · [Все версии](https://github.com/L4NOTTE/LUMEN-IS-Web-browser/releases). В Windows-комплекте контрольные суммы находятся в `SHA256SUMS.txt`.
 
 ### Установка на Windows
 
@@ -79,20 +80,19 @@ sudo apt install ./lumen_0.6.0_amd64.deb
 
 Также доступен архив TAR.GZ для запуска при наличии необходимых системных зависимостей. Подробнее о Linux, совместимости и ограничениях — в [LINUX.md](LINUX.md) и [LINUX-PARITY.md](LINUX-PARITY.md).
 
-## Что нового в Lumen 0.6.0
+## Что нового в Lumen 0.6.5
 
 ### Windows
 
-- Добавлена отдельная ручка перемещения окна рядом с кнопкой новой вкладки. Она доступна даже при большом количестве открытых вкладок.
-- Двойной щелчок по ручке разворачивает окно или восстанавливает его прежний размер.
-- Добавлена раздельная очистка кэша и cookie. По умолчанию выбран только кэш.
+- Масштаб страницы теперь сохраняется во время медленного перехода: исчезло промежуточное изменение на 100% до появления нового документа.
+- При переходе между сайтами применяются их собственные сохранённые значения масштаба. Проверены обратные и прямые переходы по истории, редиректы, перезагрузка страницы и восстановление сеанса.
+- Сохранены исправления 0.6.4: восстановление окон без искусственной пустой вкладки и более точные косметические правила Яндекс Карт.
 
-### Linux
+### Linux Preview
 
-- Опубликованы DEB-пакет и архив Ubuntu x64 на WebKitGTK.
-- Добавлена выборочная очистка кэша и cookie.
+Остаётся предыдущая отдельная версия 0.6.0. Новых Linux-артефактов в составе 0.6.5 нет.
 
-[Подробности релиза](https://github.com/L4NOTTE/LUMEN-IS-Web-browser/releases/tag/v0.6.0) · [История обновлений](UPDATES.md)
+[История обновлений](UPDATES.md)
 
 ## Горячие клавиши
 
